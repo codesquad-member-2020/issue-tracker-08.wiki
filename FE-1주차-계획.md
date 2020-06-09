@@ -12,11 +12,11 @@
 ~~- 강의 듣기~~  
 
 ### 화요일
-- 수업(오후 2시~ )
-- 스타일 테마 작업([참고 - ed](https://github.com/codesquad-member-2020/airbnb-09/blob/dev/FE/src/styles/Button.js
-))
-- 로그인 화면
-- 이슈 목록 화면 **틀만**
+~~- 수업(오후 2시~ )~~  
+~~- 스타일 테마 작업([참고 - ed](https://github.com/codesquad-member-2020/airbnb-09/blob/dev/FE/src/styles/Button.js
+))~~  
+- 로그인 화면 => Sally
+- 이슈 목록 화면 **틀만** => Hoo
 
 ### 수요일
 - 이슈 목록 화면 - button component
