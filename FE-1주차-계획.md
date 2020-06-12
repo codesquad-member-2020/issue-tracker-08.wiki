@@ -20,12 +20,12 @@
 
 ### 수요일
 ~~- 라우팅 처리~~  
-- 이슈 목록 화면 - button component
-- 새로운 이슈 쓰기 화면
+~~- 이슈 목록 화면 - button component~~  
+~~- 새로운 이슈 쓰기 화면~~  
 
 ### 목요일
-- 이슈 상세 화면
-- Label List 화면
+~~- 이슈 상세 화면~~  
+~~- Label List 화면~~  
 
 ### 금요일
 - Milestone 화면
