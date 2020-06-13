@@ -28,5 +28,5 @@
 ~~- Label List 화면~~  
 
 ### 금요일
-- Milestone 화면
-- New Milestone 화면
+~~- Milestone 화면~~
+~~- New Milestone 화면~~
