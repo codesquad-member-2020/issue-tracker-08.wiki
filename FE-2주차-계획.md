@@ -5,10 +5,12 @@
 ### 화요일
 - qna 수업
 - 상태관리 설계
+- 데이터 요청 custom hook
 
 ### 수요일
 - 로그인/회원가입 (oauth, api)
 - debounce hook
+
 
 ### 목요일
 - 
