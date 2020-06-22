@@ -7,13 +7,9 @@
 ~~- 상태관리 설계~~  
 ~~- 데이터 요청 custom hook~~  
 
-### 수요일
-- 라벨 페이지 CRUD API 연결
-- 마일스톤 페이지 CRUD API 연결
+### 수요일 ~ 금요일
+**Hoo**  
+- ~~라벨 페이지 CRUD API 연결~~
+**Sally**
+- ~~마일스톤 페이지 CRUD API 연결~~
 
-### 목요일
-- 로그인/회원가입 (oauth, api)
-- debounce hook
-
-### 금요일
-- 
