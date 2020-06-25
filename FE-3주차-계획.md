@@ -15,4 +15,5 @@
 
 ### 목요일
 
+- 이슈 - 이슈 상세 get,  2순위 : post, put, delete, patch 
 - 최종 데모 준비 
