@@ -31,4 +31,5 @@
 ### 금요일
 
 - 필터들에 데이터 적용하기 (material ui refactoring)
+- 이슈 디테일 부분 fetch 요청 연결
 - 이슈리스트에서 필터기능
