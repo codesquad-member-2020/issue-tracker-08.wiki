@@ -4,12 +4,14 @@
 - 이미지 업로드
 - 서버 이전
 
+---
 
 - pre rendering
 - useMemo, React.memo, useCallback 사용하여 최적화 
 - react-helmet 사용해 타이틀 적용시키기 (메타태그도 될수 있으면 하기)
 - skeleton loading
 
+---
 ### 월요일
 
 - 
