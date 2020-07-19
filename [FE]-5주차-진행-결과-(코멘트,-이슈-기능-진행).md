@@ -5,6 +5,7 @@
 3. 이슈 제목 수정 기능 [Pull #140](https://github.com/codesquad-member-2020/issue-tracker-08/pull/140)
 4. 리팩토링(컴포넌트 나누기 + PR 리뷰 반영) [Pull #143](https://github.com/codesquad-member-2020/issue-tracker-08/pull/143)
 5. 이슈 생성/수정 시에 Vertical Filter 체크 요소 변경시키는 기능 [Pull #147](https://github.com/codesquad-member-2020/issue-tracker-08/pull/147)
+6. 로컬스토리지 미사용 [Issue #141](https://github.com/codesquad-member-2020/issue-tracker-08/issues/141#issuecomment-658708720)
 
 ### 1. 코멘트 수정 기능 
 
@@ -75,3 +76,21 @@
 - 마일스톤은 한 가지 선택시 팝업 바로 꺼지도록 함
 - 마일스톤 한 가지 선택시 나머지 마일스톤 누를 수 없도록 비활성화 
 <img src="https://user-images.githubusercontent.com/45891045/87782532-a563e800-c86d-11ea-8f11-ec460eb7a245.png" width="500px" />
+
+### 6. 로컬스토리지 미사용
+
+[[링크] **When to Use LocalStorage**](https://stackabuse.com/storing-data-in-the-browser-with-localstorage/): 브라우저를 새로 고친 경우에도 사용자가 쉽게 볼 수있는 데이터를 유지하고 싶을 때 사용
+- **주로 사용하는 경우**: UI 테마와 같은 사용자 기본 설정
+- **권하지 않는 경우**: 많은 양의 데이터(큰 JSON 객체를 저장할 때 성능 비용이 증가하기 때문에), 민감한 정보 
+
+### 
+받아온 데이터를 로컬스토리지에 저장한 결과, 새로고침을 해도 데이터 추가 이전 상태로 유지되었음.  
+따라서 로컬스토리지는 현재 프로젝트에 알맞지 않다고 생각됨.(로그인 유저 정보를 저장하기도 하지만 현재 프로젝트는 유저 정보를 쿠키로 관리하고 있음)  
+데이터가 바뀌지 않을 때 재랜더시키지 않는 react hook 환경에서의 최적화 환경을 생각해 봐야 한다고 여겨짐.  
+- 아래는 페이스북의 로컬스토리지 내역
+
+<img width="949" alt="Screen Shot 2020-07-15 at 20 47 58" src="https://user-images.githubusercontent.com/30427711/87541607-79652d00-c6dc-11ea-84d6-7eea33e2332b.png">
+
+- 아래는 해커랭크의 로컬스토리지 내역  
+
+![image](https://user-images.githubusercontent.com/30427711/87876039-2e1a8980-ca10-11ea-900c-1bcbeef7a351.png)
